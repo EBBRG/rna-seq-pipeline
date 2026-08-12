@@ -2,7 +2,7 @@
 
 ### From GEO Raw Counts to Differential Expression, Visualization, and Functional Enrichment
 <div align="justify">
-A complete, step-by-step RNA-seq analysis pipeline that takes a **raw counts matrix from GEO** and produces differential expression (DESeq2), publication-grade visualizations (PCA, volcano, MA, heatmaps), and functional enrichment (GO, KEGG, GSEA) — with a single-command master runner.
+A complete, step-by-step RNA-seq analysis pipeline that takes a **raw counts matrix from GEO** and produces differential expression (DESeq2), publication-grade visualizations (PCA, volcano, MA, heatmaps), and functional enrichment (GO, KEGG, GSEA)  with a single-command master runner.
 
 Developed and maintained by the **Evo Biology and Bioinformatics Research Group (EBBRG)**, University of Agriculture Faisalabad.
 
